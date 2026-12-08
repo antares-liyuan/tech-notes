@@ -4,6 +4,7 @@
 
 | 日期 | 标题 | 一句话 |
 |---|---|---|
+| 2026-12-08 | [为什么搜 A 点进去是 B：SEO 伪装（Cloaking）的原理与检测](articles/2026-12-08-seo-cloaking-detection.md) | 从防御角度讲清伪装怎么区分爬虫与真人，附本机无害实验靶机与两个检测器 |
 | 2026-12-07 | [关于 GPG 与 OpenPGP：下载页上的签名到底在验什么？](articles/2026-12-07-gpg-openpgp.md) | 从下载包验签讲起，区分 OpenPGP、SSH 密钥认证和 HTTPS 证书信任 |
 | 2026-12-07 | [关于 OWASP：Top 10 之外，开发团队该看什么？](articles/2026-12-07-owasp.md) | 用后台导出示例区分 OWASP 的几类资料，并回顾 SecTools.org 工具目录的沿革 |
 | 2026-12-07 | [MD5 算法的前世今生](articles/2026-12-07-md5-past-and-present.md) | 从文件校验到证书碰撞，厘清 MD5 何时还能用、何时该换成 SHA-256 或数字签名 |
